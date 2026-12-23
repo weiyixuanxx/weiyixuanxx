@@ -19,7 +19,7 @@ LLM · 强化学习 · AI Agent · 深度学习框架 · 形式化验证 · 密�
 * 🔬 目前在中国科学院软件所可信计算与信息保障实验室从事研究工作
 
 ---
-曾参与开发：
+主要项目：
 [![PaddleFormers](https://img.shields.io/badge/PaddleFormers-PaddlePaddle-0062FF?style=flat-square&logo=github&logoColor=white)](https://github.com/PaddlePaddle/PaddleFormers)
 
 使用：
